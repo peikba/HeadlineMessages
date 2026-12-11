@@ -1,4 +1,4 @@
-pageextension 78515 "BAC User Setup" extends "User Setup"
+pageextension 78715 "BAC User Setup" extends "User Setup"
 {
 
     actions

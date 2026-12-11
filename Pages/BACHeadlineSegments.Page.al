@@ -1,4 +1,4 @@
-page 78504 "BAC Headline Segments"
+page 78704 "BAC Headline Segments"
 {
     Caption = 'Headline Segments';
     PageType = List;

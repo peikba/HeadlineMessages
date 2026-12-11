@@ -1,4 +1,4 @@
-page 78506 "BAC Headline Messages"
+page 78706 "BAC Headline Messages"
 {
     Caption = 'Headline Messages';
     PageType = List;
@@ -37,10 +37,10 @@ page 78506 "BAC Headline Messages"
         }
     }
 
-actions
-{
-    area(Processing)
+    actions
     {
+        area(Processing)
+        {
             action(Translations)
             {
                 Caption = 'Translations';
@@ -48,11 +48,12 @@ actions
                 PromotedCategory = Process;
                 Image = List;
                 RunObject = page "BAC Translations";
-                RunPageLink = "Entry No."=field("Entry No.");
+                RunPageLink = "Entry No." = field("Entry No.");
                 ApplicationArea = All;
+                Tooltip = 'Opens the translations page.';
             }
+        }
     }
-}
     trigger OnClosePage()
     var
         NoSegemntWarningLbl: Label 'No Segments have been selected for this message - Close anyway?';

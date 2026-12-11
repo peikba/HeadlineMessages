@@ -1,4 +1,4 @@
-table 78502 "BAC Headline Selection"
+table 78702 "BAC Headline Selection"
 {
     Caption = 'Headline Selection';
     DataClassification = SystemMetadata;

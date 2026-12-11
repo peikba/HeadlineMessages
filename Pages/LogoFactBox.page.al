@@ -1,4 +1,4 @@
-page 78507 "BAC AL Logo FactBox"
+page 78707 "BAC AL Logo FactBox"
 {
     PageType = CardPart;
     Editable = false;
@@ -16,6 +16,7 @@ page 78507 "BAC AL Logo FactBox"
                 usercontrol(Logo; LogoPicture)
                 {
                     ApplicationArea = All;
+                    
                 }
             }
         }

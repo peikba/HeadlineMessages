@@ -1,4 +1,4 @@
-table 78503 "BAC Headline Segments"
+table 78703 "BAC Headline Segments"
 {
     DataClassification = ToBeClassified;
 

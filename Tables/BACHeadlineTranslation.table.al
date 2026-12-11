@@ -1,4 +1,4 @@
-table 78501 "BAC Headline Translation"
+table 78701 "BAC Headline Translation"
 {
     Caption = 'Headline Translation';
     DataClassification = ToBeClassified;

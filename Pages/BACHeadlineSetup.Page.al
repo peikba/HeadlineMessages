@@ -1,4 +1,4 @@
-page 78500 "BAC Headline Setup"
+page 78700 "BAC Headline Setup"
 {
     Caption = 'Headline Setup';
     PageType = Card;
@@ -66,6 +66,7 @@ page 78500 "BAC Headline Setup"
                 RunObject = page "BAC Translations";
                 RunPageLink = "Entry No." = const(0);
                 ApplicationArea = All;
+                ToolTip = 'Opens the translations page.';
             }
             action(HeadlinePageSelections)
             {
@@ -74,7 +75,7 @@ page 78500 "BAC Headline Setup"
                 Promoted = true;
                 PromotedCategory = Process;
                 Image = List;
-                RunObject = page "BAC Headline Pages";
+                RunObject = page "BAC Headlines";
                 ApplicationArea = All;
             }
             action(HeadlineSegments)
@@ -115,6 +116,7 @@ page 78500 "BAC Headline Setup"
                 ApplicationArea = All;
                 Promoted = true;
                 PromotedCategory = Process;
+                ToolTip = 'Opens the about page for headline messages.';
 
             }
         }
@@ -127,7 +129,7 @@ page 78500 "BAC Headline Setup"
     trigger OnOpenPage()
     var
         PublishedApp: Record "NAV App Installed App";
-        EssentialBusinessHeadlinesWarninglbl: Label 'The Extension %1 is installed in the system. This will prevent the headline of the %2 to be shown. Uninstall Extension %1 to have the %2 shown. All other messages will still appear';
+        EssentialBusinessHeadlinesWarningLbl: Label 'The Extension %1 is installed in the system. This will prevent the headline of the %2 to be shown. Uninstall Extension %1 to have the %2 shown. All other messages will still appear', Comment = '%1 = Extension Name, %2 = Headline Text';
     begin
         if not rec.Get() then begin
             Rec.Init();
@@ -136,6 +138,6 @@ page 78500 "BAC Headline Setup"
         PublishedApp.SetRange("App ID", '2a89f298-7ffd-44a5-a7ce-e08dac98abce');
         ShowEssentialBusinessHeadlinesWarning := PublishedApp.FindFirst();
         if ShowEssentialBusinessHeadlinesWarning then
-            EssentialBusinessHeadlinesWarningText := StrSubstNo(EssentialBusinessHeadlinesWarninglbl, PublishedApp.Name, Rec.FieldCaption("Default Message Text"));
+            EssentialBusinessHeadlinesWarningText := StrSubstNo(EssentialBusinessHeadlinesWarningLbl, PublishedApp.Name, Rec.FieldCaption("Default Message Text"));
     end;
 }

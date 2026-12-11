@@ -1,4 +1,4 @@
-pageextension 78508 "BAC Serv.Dispatcher Headlines" extends "Headline RC Serv. Dispatcher"
+pageextension 78707 "BAC Product Planner Headlines" extends "Headline RC Prod. Planner"
 {
     layout
     {
@@ -13,6 +13,7 @@ pageextension 78508 "BAC Serv.Dispatcher Headlines" extends "Headline RC Serv. D
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart1Visible;
+                    ShowCaption = false;
 
                     trigger OnDrillDown()
                     begin
@@ -26,6 +27,7 @@ pageextension 78508 "BAC Serv.Dispatcher Headlines" extends "Headline RC Serv. D
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart2Visible;
+                    ShowCaption = false;
 
                     trigger OnDrillDown()
                     begin
@@ -40,6 +42,7 @@ pageextension 78508 "BAC Serv.Dispatcher Headlines" extends "Headline RC Serv. D
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart3Visible;
+                    ShowCaption = false;
                     trigger OnDrillDown()
                     begin
                         if DrillDown3Visible and (HyperLinkText[3] <> '') then
@@ -52,6 +55,7 @@ pageextension 78508 "BAC Serv.Dispatcher Headlines" extends "Headline RC Serv. D
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart4Visible;
+                    ShowCaption = false;
                     trigger OnDrillDown()
                     begin
                         if DrillDown4Visible and (HyperLinkText[4] <> '') then
@@ -64,6 +68,7 @@ pageextension 78508 "BAC Serv.Dispatcher Headlines" extends "Headline RC Serv. D
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart5Visible;
+                    ShowCaption = false;    
                     trigger OnDrillDown()
                     begin
                         if DrillDown5Visible and (HyperLinkText[5] <> '') then
@@ -78,9 +83,9 @@ pageextension 78508 "BAC Serv.Dispatcher Headlines" extends "Headline RC Serv. D
     var
         RCSelection: Record "BAC Headline Selection";
     begin
-        if not RCSelection.Get(1448) then
+        if not RCSelection.Get(1447) then
             Clear(RCSelection);
-       if not RCSelection.Selected then
+        if not RCSelection.Selected then
             exit;
         HeadlineMgt.GetUserMessages(1, HeadlineText[1], HyperLinkText[1]);
         HeadlinePart1Visible := HeadlineText[1] <> '';

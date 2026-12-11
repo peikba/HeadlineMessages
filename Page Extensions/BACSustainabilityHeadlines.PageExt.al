@@ -1,11 +1,11 @@
-pageextension 78513 "BAC Sustainability Headlines" extends "Headline Sustainability RC"
+pageextension 78713 "BAC Sustainability Headlines" extends "Headline Sustainability RC"
 {
     layout
     {
         addlast(content)
         {
             group("BAC Messages")
-             {
+            {
                 ShowCaption = false;
                 field(HeadlineText1; HeadlineText[1])
                 {
@@ -13,6 +13,7 @@ pageextension 78513 "BAC Sustainability Headlines" extends "Headline Sustainabil
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart1Visible;
+                    ShowCaption = false;
 
                     trigger OnDrillDown()
                     begin
@@ -26,6 +27,7 @@ pageextension 78513 "BAC Sustainability Headlines" extends "Headline Sustainabil
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart2Visible;
+                    ShowCaption = false;
 
                     trigger OnDrillDown()
                     begin
@@ -40,6 +42,7 @@ pageextension 78513 "BAC Sustainability Headlines" extends "Headline Sustainabil
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart3Visible;
+                    ShowCaption = false;
                     trigger OnDrillDown()
                     begin
                         if DrillDown3Visible and (HyperLinkText[3] <> '') then
@@ -52,6 +55,7 @@ pageextension 78513 "BAC Sustainability Headlines" extends "Headline Sustainabil
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart4Visible;
+                    ShowCaption = false;
                     trigger OnDrillDown()
                     begin
                         if DrillDown4Visible and (HyperLinkText[4] <> '') then
@@ -64,6 +68,7 @@ pageextension 78513 "BAC Sustainability Headlines" extends "Headline Sustainabil
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart5Visible;
+                    ShowCaption = false;    
                     trigger OnDrillDown()
                     begin
                         if DrillDown5Visible and (HyperLinkText[5] <> '') then
@@ -80,7 +85,7 @@ pageextension 78513 "BAC Sustainability Headlines" extends "Headline Sustainabil
     begin
         if not RCSelection.Get(6238) then
             Clear(RCSelection);
-       if not RCSelection.Selected then
+        if not RCSelection.Selected then
             exit;
         HeadlineMgt.GetUserMessages(1, HeadlineText[1], HyperLinkText[1]);
         HeadlinePart1Visible := HeadlineText[1] <> '';

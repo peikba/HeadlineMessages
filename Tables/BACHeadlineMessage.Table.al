@@ -1,4 +1,4 @@
-table 78505 "BAC Headline Message"
+table 78705 "BAC Headline Message"
 {
     DataClassification = ToBeClassified;
 

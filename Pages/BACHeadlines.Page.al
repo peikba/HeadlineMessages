@@ -1,6 +1,6 @@
-page 78502 "BAC Headline Pages"
+page 78702 "BAC Headlines"
 {
-    Caption = 'Headline Pages';
+    Caption = 'Headlines';
     PageType = List;
     ApplicationArea = All;
     UsageCategory = Lists;
@@ -15,23 +15,29 @@ page 78502 "BAC Headline Pages"
             {
                 field("Object ID"; Rec."Object ID")
                 {
-
+                    ApplicationArea = All;
+                    ToolTip = 'The ID of the object.';
                 }
                 field("Object Name"; Rec."Object Name")
                 {
-
+                    ApplicationArea = All;
+                    ToolTip = 'The name of the object.';
                 }
                 field("Object Type"; Rec."Object Type")
                 {
-
+                    ApplicationArea = All;
+                    ToolTip = 'The type of the object.';
                 }
                 field("Object Subtype"; Rec."Object Subtype")
                 {
-
+                    ApplicationArea = All;
+                    ToolTip = 'The subtype of the object.';
                 }
                 field(FieldSelected; FieldSelected)
                 {
                     Caption = 'Headline Selected';
+                    ApplicationArea = All;
+                    ToolTip = 'Indicates whether the headline is selected.';
                     trigger OnValidate()
                     var
                         RCSelection: Record "BAC Headline Selection";
@@ -56,20 +62,6 @@ page 78502 "BAC Headline Pages"
         }
     }
 
-    actions
-    {
-        area(Processing)
-        {
-            action(ActionName)
-            {
-
-                trigger OnAction()
-                begin
-                    //Rec.GetOrCreateHeadline();                   
-                end;
-            }
-        }
-    }
     var
         FieldSelected: Boolean;
         RoleCenterFilter: Text;
@@ -78,9 +70,9 @@ page 78502 "BAC Headline Pages"
     var
         RCSelection: Record "BAC Headline Selection";
     begin
-        if RCSelection.Get(Rec."Object ID") then begin
-            FieldSelected := RCSelection.Selected;
-        end else
+        if RCSelection.Get(Rec."Object ID") then 
+            FieldSelected := RCSelection.Selected
+        else
             Clear(FieldSelected);
     end;
 

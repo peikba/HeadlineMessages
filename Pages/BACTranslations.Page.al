@@ -1,4 +1,4 @@
-page 78501 "BAC Translations"
+page 78701 "BAC Translations"
 {
     Caption = 'Translations';
     PageType = List;
@@ -12,9 +12,12 @@ page 78501 "BAC Translations"
             group(DocumentText)
             {
                 Caption = 'Document Text';
-                field(HeadlineSetup; OriginalText)
+                field(HeadlineSetup2; OriginalText)
                 {
+                    Caption = 'Original Text';
                     Editable = false;
+                    ApplicationArea = All;
+                    ToolTip = 'The original text of the headline.';
                 }
 
             }

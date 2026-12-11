@@ -1,6 +1,7 @@
-permissionset 78500 "BAC Gen.Permission"
+namespace Headline;
+
+permissionset 78701 HeadlineMessages
 {
-    Caption='BAC GeneratedPermission';
     Assignable = true;
     Permissions = tabledata "BAC Headline Message"=RIMD,
         tabledata "BAC Headline Segments"=RIMD,
@@ -16,10 +17,12 @@ permissionset 78500 "BAC Gen.Permission"
         table "BAC User Headline Segment"=X,
         codeunit "BAC Event Subscriptions"=X,
         codeunit "BAC Headline Mgt"=X,
+        page "BAC About Headline Messages"=X,
+        page "BAC AL Logo FactBox"=X,
         page "BAC Headline Messages"=X,
-        page "BAC Headline Pages"=X,
         page "BAC Headline Segments"=X,
         page "BAC Headline Setup"=X,
+        page "BAC Headlines"=X,
         page "BAC Translations"=X,
         page "BAC User Headline Segments"=X;
 }

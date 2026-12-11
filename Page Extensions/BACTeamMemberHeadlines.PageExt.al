@@ -1,4 +1,4 @@
-pageextension 78506 "BAC TeamMember Headlines" extends "Headline RC Team Member"
+pageextension 78706 "BAC TeamMember Headlines" extends "Headline RC Team Member"
 {
     layout
     {
@@ -13,6 +13,7 @@ pageextension 78506 "BAC TeamMember Headlines" extends "Headline RC Team Member"
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart1Visible;
+                    ShowCaption = false;    
 
                     trigger OnDrillDown()
                     begin
@@ -26,6 +27,7 @@ pageextension 78506 "BAC TeamMember Headlines" extends "Headline RC Team Member"
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart2Visible;
+                    ShowCaption = false;    
 
                     trigger OnDrillDown()
                     begin
@@ -40,6 +42,7 @@ pageextension 78506 "BAC TeamMember Headlines" extends "Headline RC Team Member"
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart3Visible;
+                    ShowCaption = false;    
                     trigger OnDrillDown()
                     begin
                         if DrillDown3Visible and (HyperLinkText[3] <> '') then
@@ -52,6 +55,7 @@ pageextension 78506 "BAC TeamMember Headlines" extends "Headline RC Team Member"
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart4Visible;
+                    ShowCaption = false;    
                     trigger OnDrillDown()
                     begin
                         if DrillDown4Visible and (HyperLinkText[4] <> '') then
@@ -64,6 +68,7 @@ pageextension 78506 "BAC TeamMember Headlines" extends "Headline RC Team Member"
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart5Visible;
+                    ShowCaption = false;        
                     trigger OnDrillDown()
                     begin
                         if DrillDown5Visible and (HyperLinkText[5] <> '') then
@@ -80,7 +85,7 @@ pageextension 78506 "BAC TeamMember Headlines" extends "Headline RC Team Member"
     begin
         if not RCSelection.Get(1446) then
             Clear(RCSelection);
-       if not RCSelection.Selected then
+        if not RCSelection.Selected then
             exit;
         HeadlineMgt.GetUserMessages(1, HeadlineText[1], HyperLinkText[1]);
         HeadlinePart1Visible := HeadlineText[1] <> '';

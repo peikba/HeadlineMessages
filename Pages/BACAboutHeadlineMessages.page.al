@@ -1,4 +1,4 @@
-page 78503 "BAC About Headline Messages"
+page 78703 "BAC About Headline Messages"
 {
     Caption = 'About Headline Messages';
     PageType = Card;
@@ -8,7 +8,7 @@ page 78503 "BAC About Headline Messages"
     {
         area(Content)
         {
-            group("About AL Translation Tool")
+            group("About Headline Messages")
             {
 
                 Caption = 'About Headline Message';
@@ -27,41 +27,45 @@ page 78503 "BAC About Headline Messages"
                         Caption = 'Version';
                         ApplicationArea = All;
                         Editable = false;
+                        Tooltip = 'The version of the app.';
                     }
                     field(AppName; AppName)
                     {
                         Caption = 'App Name';
                         ApplicationArea = All;
                         Editable = false;
+                        Tooltip = 'The name of the app.';
                     }
                     field(AppPublisher; AppPublisher)
                     {
                         Caption = 'App Publisher';
                         ApplicationArea = All;
                         Editable = false;
+                        Tooltip = 'The publisher of the app.';
                     }
                 }
             }
         }
     }
-actions
-{
-    area(Processing)
+    actions
     {
-        action(Disclaimer)
+        area(Processing)
         {
-            Caption='Disclaimer';
-            image=Warning;
-            Promoted=true;
-            PromotedCategory=Process;
-            ApplicationArea=all;
-            trigger OnAction()
-            begin
-                Hyperlink('https://ba-consult.dk/downloads/warrenty.txt');                
-            end;
+            action(Disclaimer)
+            {
+                Caption = 'Disclaimer';
+                image = Warning;
+                Promoted = true;
+                PromotedCategory = Process;
+                ApplicationArea = all;
+                Tooltip = 'Opens the disclaimer page.';
+                trigger OnAction()
+                begin
+                    Hyperlink('https://ba-consult.dk/downloads/warrenty.txt');
+                end;
+            }
         }
     }
-}
     var
         AppVersion: Text[10];
         AppName: Text;

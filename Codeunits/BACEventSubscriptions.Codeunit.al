@@ -1,12 +1,12 @@
-codeunit 78500 "BAC Event Subscriptions"
+codeunit 78700 "BAC Event Subscriptions"
 {
     [EventSubscriber(ObjectType::Codeunit, Codeunit::"RC Headlines Page Common", OnAfterCreateDocumentationText, '', false, false)]
     local procedure SetHeadlineText(var DocumentationText: Text[250])
     var
-        CompanyInf: Record "Company Information";
-        DocumentText: Text[250];
         HeadlineTranslation: Record "BAC Headline Translation";
         Language: Record Language;
+        CompanyInf: Record "Company Information";
+        DocumentText: Text[250];
 
     begin
         if not HeadlineSetup.Get() then

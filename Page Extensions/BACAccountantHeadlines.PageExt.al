@@ -1,4 +1,4 @@
-pageextension 78502 "BAC Accountant Headlines" extends "Headline RC Accountant"
+pageextension 78702 "BAC Accountant Headlines" extends "Headline RC Accountant"
 {
     layout
     {
@@ -12,6 +12,7 @@ pageextension 78502 "BAC Accountant Headlines" extends "Headline RC Accountant"
                     ApplicationArea = Basic, Suite;
                     DrillDown = true;
                     Editable = false;
+                    ShowCaption = false;
                     Visible = HeadlinePart1Visible;
 
                     trigger OnDrillDown()
@@ -26,6 +27,7 @@ pageextension 78502 "BAC Accountant Headlines" extends "Headline RC Accountant"
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart2Visible;
+                    ShowCaption = false;
 
                     trigger OnDrillDown()
                     begin
@@ -40,6 +42,7 @@ pageextension 78502 "BAC Accountant Headlines" extends "Headline RC Accountant"
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart3Visible;
+                    ShowCaption = false;
                     trigger OnDrillDown()
                     begin
                         if DrillDown3Visible and (HyperLinkText[3] <> '') then
@@ -52,6 +55,7 @@ pageextension 78502 "BAC Accountant Headlines" extends "Headline RC Accountant"
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart4Visible;
+                    ShowCaption = false;
                     trigger OnDrillDown()
                     begin
                         if DrillDown4Visible and (HyperLinkText[4] <> '') then
@@ -64,6 +68,7 @@ pageextension 78502 "BAC Accountant Headlines" extends "Headline RC Accountant"
                     DrillDown = true;
                     Editable = false;
                     Visible = HeadlinePart5Visible;
+                    ShowCaption = false;
                     trigger OnDrillDown()
                     begin
                         if DrillDown5Visible and (HyperLinkText[5] <> '') then
@@ -80,7 +85,7 @@ pageextension 78502 "BAC Accountant Headlines" extends "Headline RC Accountant"
     begin
         if not RCSelection.Get(1442) then
             Clear(RCSelection);
-       if not RCSelection.Selected then
+        if not RCSelection.Selected then
             exit;
         HeadlineMgt.GetUserMessages(1, HeadlineText[1], HyperLinkText[1]);
         HeadlinePart1Visible := HeadlineText[1] <> '';

@@ -1,4 +1,4 @@
-table 78500 "BAC Headline Setup"
+table 78700 "BAC Headline Setup"
 {
     DataClassification = ToBeClassified;
 
